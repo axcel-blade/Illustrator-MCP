@@ -6,11 +6,13 @@
 |---|---|---|
 | Windows | 10 or 11 (x64) | Bridge uses COM (`Illustrator.Application.DoJavaScriptFile`) |
 | macOS | 12+ (Intel or Apple Silicon) | Bridge uses AppleScript (`do javascript file`) |
-| Node.js | 20 LTS or newer | `node -v` |
+| Node.js | 20.12 or newer | `node -v` |
 | pnpm | 10.x (pinned via `packageManager` in package.json) | Installed with Corepack |
 | Adobe Illustrator | 2020 (v24) or newer recommended | `uuid` lookups and `applyEffect` need 2020+/2018+ |
 | Claude Desktop | current | stdio transport |
 | ChatGPT | plan with Developer Mode | remote HTTPS transport; see §5 |
+
+On Windows, the [one-line installer](../README.md) also installs Node.js, pnpm and Python if they are missing, with winget and npm. On macOS, it installs Node.js with Homebrew, and pnpm.
 
 ## 2. pnpm
 
