@@ -43,7 +43,7 @@ See [docs/LIMITATIONS.md](docs/LIMITATIONS.md) for details.
 
 ## Quick start
 
-Requirements: **Windows 10/11 or macOS**, Node.js 20+, pnpm (via Corepack), Adobe Illustrator 2020 or later.
+Requirements: **Windows 10/11 or macOS**, Node.js 20.12+, pnpm (via Corepack), Adobe Illustrator 2020 or later.
 
 ### One-line install
 
