@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The website has instructions to uninstall, for Windows and macOS.
 - CI also runs the tests on macOS.
 - Fixed: on macOS, a Windows path such as `C:\folder\file.png` was accepted and became a file with an odd name. It is now refused.
 - The documentation says that macOS is not tested in Illustrator.
