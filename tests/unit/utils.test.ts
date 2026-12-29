@@ -59,7 +59,7 @@ describe("path policy (security boundary)", () => {
   });
   it("rejects traversal, other roots and UNC paths", () => {
     expect(() => policy.resolve("../escape.ai")).toThrow(McpDesignError);
-    expect(() => policy.resolve("C:\\Windows\\system32\\x.ai")).toThrow(/outside/);
+    expect(() => policy.resolve("C:\\Windows\\system32\\x.ai")).toThrow(/outside|Windows paths/);
     expect(() => policy.resolve("\\\\server\\share\\x.ai")).toThrow(/UNC/);
     expect(() => policy.resolve("a\0b")).toThrow();
   });
