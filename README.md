@@ -35,7 +35,7 @@ Adobe Illustrator ── ExtendScript ops (illustrator-scripts/*.jsx)
 |---|---|
 | MCP server (stdio + Streamable HTTP), 208 tools, 16 resources, 17 prompts, background jobs | Implemented, covered by automated tests; jobs, resources and production tools verified live on Illustrator 2027 (31.0) |
 | Design engine (planner, 26 templates incl. UI screens, 15 styles, auto layout, UI components, design tokens, UI/UX Pro Max design knowledge, validator, compiler, analyzer, revisions, variations) | Implemented, covered by automated tests |
-| Bridge (queue, timeouts, allowlist, error mapping, COM + AppleScript runners, document pinning) | Implemented; Windows COM verified with Illustrator; macOS AppleScript adapter added |
+| Bridge (queue, timeouts, allowlist, error mapping, COM + AppleScript runners, document pinning) | Implemented; Windows COM verified with Illustrator; the macOS AppleScript adapter is not tested in Illustrator on a Mac |
 | ExtendScript operations inside a real Illustrator | Verified against Illustrator 2026 (30.8) on Windows with `pnpm test:e2e`, `test:e2e:design` and `test:e2e:advanced` (44/44); see [docs/TEST_REPORT.md](docs/TEST_REPORT.md) |
 | ChatGPT remote connection | Transport implemented and tested locally; not verified against ChatGPT |
 

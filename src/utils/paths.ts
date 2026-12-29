@@ -24,6 +24,10 @@ export class PathPolicy {
     if (input.startsWith("\\\\") || input.startsWith("//")) {
       throw new McpDesignError("PATH_NOT_ALLOWED", "Network (UNC) paths are not allowed");
     }
+    // Elsewhere "\\" is a normal character, so a Windows path would become an odd file name inside the first root.
+    if (process.platform !== "win32" && input.includes("\\")) {
+      throw new McpDesignError("PATH_NOT_ALLOWED", "Windows paths do not work on this system. Use / between folders");
+    }
     const full = normalize(isAbsolute(input) ? resolve(input) : resolve(this.roots[0]!, input));
     const inside = this.roots.some((root) => {
       const rel = relative(root, full);

@@ -87,3 +87,7 @@ Bugs found in the existing code:
 2. MCP clients default to a 60 s request timeout, the same as `ILLUSTRATOR_TIMEOUT_MS`. A slow operation then fails on the client before the server can return `BRIDGE_TIMEOUT`. Consider defaulting the server timeout to about 50 s, or sending progress notifications.
 3. Each call starts a new PowerShell process (about 2.5–3 s overhead). A persistent PowerShell or COM host would make multi-step designs much faster.
 4. The JSX fixes above cannot be covered by the mock-based vitest suite. Run `pnpm test:e2e` on a Windows machine with Illustrator before each release.
+
+## Not tested
+
+- Illustrator on macOS. CI runs the installer and the simulated tests there, but not the AppleScript connection to Illustrator.

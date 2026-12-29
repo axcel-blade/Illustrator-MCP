@@ -2,6 +2,8 @@
 
 ## Unverified
 
+- **macOS is not tested in Illustrator.** The server, its tests and the installer run on macOS in CI, but the AppleScript connection was never
+  used with Illustrator on a Mac.
 - ExtendScript operations are verified against **Illustrator 2026 (30.8) only** (see [TEST_REPORT.md](TEST_REPORT.md)).
   Older versions (2020+) are expected to work but are untested; `uuid` lookups need 2020+. Least-covered items: live-effect XML
   (`apply_shadow`, `apply_blur`, glows) and the `rulerType` preference codes (`set_document_units`).
