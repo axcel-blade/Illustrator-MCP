@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The installers can remove Illustrator MCP again: `-Uninstall` on Windows, `--uninstall` on macOS.
+
 ## 1.3.0 — 2026-12-23
 
 ### Added
