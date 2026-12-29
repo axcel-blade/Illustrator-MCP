@@ -176,3 +176,25 @@ user (Illustrator needs an interactive desktop session; it cannot run as a Windo
 
 On macOS, use a LaunchAgent that starts `node dist/index.js --transport http` in your login session (same constraint:
 Illustrator needs a GUI session).
+
+## Uninstall
+
+Quit your AI clients first. The installer also removes what it installed.
+
+Windows (PowerShell):
+
+```powershell
+& ([scriptblock]::Create((irm https://axcel-blade.github.io/Illustrator-MCP/install.ps1))) -Uninstall
+```
+
+macOS (Terminal):
+
+```bash
+curl -fsSL https://axcel-blade.github.io/Illustrator-MCP/install.sh | bash -s -- --uninstall
+```
+
+This removes the install folder, its `illustrator` entries in your MCP clients. Client entries that start another copy of the server
+stay, and so do your documents, files in the install folder's `output`, Node.js and pnpm. For a custom folder, add
+`-InstallDir` (macOS: `--dir`).
+
+If you installed from source, remove the `illustrator` entry from your clients, then delete the project folder.
